@@ -1,0 +1,14 @@
+{
+    "categories": {
+        "0": "technical",
+        "1": "productivity"
+    },
+    "data_tracked": false,
+    "demo_page": "https://bublet.bubbleapps.io/version-test/demo/event-listener",
+    "description": "This plugin allows you add custom event listeners to any Bubble element.\n\nFull documentation:\nhttps://bublet.bubbleapps.io/version-test/docs/event-listener\n\nDemonstration and examples:\nhttps://bublet.bubbleapps.io/version-test/demo/event-listener\n\nBubble editor:\nhttps://bubble.io/page?id=bublet-plugins&tab=Design&name=event-listener",
+    "image": "//meta-q.cdn.bubble.io/f1717590747557x415918456955364860/ear.png",
+    "license": "open_source",
+    "link": "https://bublet.bubbleapps.io/version-test/docs/event-listener",
+    "name": "Event Listener",
+    "plugin_instructions": "1. Enable the option \"Expose the option to add an ID attribute to HTML elements\" on Settings > General of your app.\n2. Add an ID attribute on the property editor of your element.\n3. Put the Event Listener on your page editor. (Don't hide it, it won't appear on the page).\n4. Use as you want.\n\nSee full documentation at:\nhttps://bublet.bubbleapps.io/version-test/docs/event-listener\n\n\nFound a bug, error or just have a suggestion? Please send to:\ngustavohrmotta@gmail.com"
+}

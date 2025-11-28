@@ -1,0 +1,70 @@
+{
+    "add_is_visible": true,
+    "can_fit_height": true,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 20,
+        "width": 20
+    },
+    "display": "Event Listener",
+    "events": {
+        "AAN": {
+            "caption": "is triggered",
+            "name": "triggered"
+        },
+        "AAa": {
+            "caption": "had an error",
+            "name": "error"
+        }
+    },
+    "fields": {
+        "AAD": {
+            "caption": "Element ID",
+            "editor": "DynamicValue",
+            "name": "element_id",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Event",
+            "doc": "The DOM event. See https://www.w3schools.com/jsref/dom_obj_event.asp for reference.",
+            "editor": "DynamicValue",
+            "name": "event",
+            "options": "Click,Double click,Long press",
+            "rank": 1,
+            "value": "text"
+        },
+        "AAF": {
+            "caption": "Enabled",
+            "default_val": true,
+            "editor": "Checkbox",
+            "name": "enabled",
+            "rank": 2
+        }
+    },
+    "icon": "ion-social-javascript",
+    "property_applications": {
+        "MinWidth": true,
+        "resizable": true
+    },
+    "states": {
+        "AAO": {
+            "caption": "is enabled",
+            "initialization_code": {
+                "fn": "function(properties, context) {\n\n\treturn properties.enabled;\n\n}"
+            },
+            "name": "enabled",
+            "value": "boolean"
+        },
+        "AAZ": {
+            "caption": "error",
+            "initialization_code": {
+                "fn": "function(properties, context) {\n\n\treturn;\n\n}"
+            },
+            "is_list": false,
+            "name": "error",
+            "value": "text"
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "caption": "Change",
+    "doc": "Make changes to an event listener",
+    "fields": {
+        "AAL": {
+            "caption": "Element ID",
+            "editor": "DynamicValue",
+            "name": "element_id",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAM": {
+            "caption": "Event",
+            "editor": "DynamicValue",
+            "name": "event",
+            "options": "Click,Double click,Long press",
+            "rank": 1,
+            "value": "text"
+        },
+        "AAP": {
+            "caption": "Enabled",
+            "default_val": true,
+            "editor": "Checkbox",
+            "name": "enabled",
+            "rank": 2
+        }
+    }
+}
